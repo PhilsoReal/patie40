@@ -147,3 +147,28 @@ button:focus-visible, a:focus-visible { outline: 3px solid #90595d; outline-offs
 .burgundy { background: #511d23; }
 .forest-green { background: #232d27; }
 .black { background: #0b0b0b; }
+
+/* Expandable programme */
+.programme { margin: 24px 0 0; border: 1px solid #d7cacc; border-radius: 16px; background: #faf8f7; text-align: left; overflow: hidden; }
+.programme summary { min-height: 56px; padding: 17px 18px; display: flex; align-items: center; justify-content: space-between; gap: 12px; color: #661f2b; cursor: pointer; list-style: none; font: 700 .83rem/1.5 "Manrope", Arial, sans-serif; }
+.programme summary::-webkit-details-marker { display: none; }
+.programme summary:focus-visible { outline: 3px solid #90595d; outline-offset: -4px; border-radius: 14px; }
+.programme summary:hover { background: #f0e1e3; }
+.programme-chevron { font: 700 1.4rem/1 Arial, sans-serif; }
+.programme[open] .programme-chevron { transform: rotate(180deg); }
+.programme[open] summary { border-bottom: 1px solid #d7cacc; background: #f0e1e3; }
+.programme-content { padding: 20px 18px; color: #62575a; font-size: 1.06rem; line-height: 1.5; }
+.programme h2 { margin: 0; color: #661f2b; font-size: 1.65rem; line-height: 1.2; }
+.programme-date { margin: 6px 0 16px; }
+.programme-reminder { margin: 0 0 20px; padding: 12px; border-left: 3px solid #90595d; background: #f0e1e3; }
+.programme h3 { margin: 24px 0 12px; color: #661f2b; font: 700 .75rem/1.5 "Manrope", Arial, sans-serif; letter-spacing: .1em; text-transform: uppercase; }
+.arrival-timeline { list-style: none; margin: 0; padding: 0; }
+.arrival-timeline > li { display: grid; grid-template-columns: 74px minmax(0, 1fr); gap: 10px; padding: 13px 0; border-bottom: 1px solid #d7cacc; }
+.arrival-timeline time { color: #661f2b; padding-top: 3px; font: 700 .76rem/1.5 "Manrope", Arial, sans-serif; }
+.arrival-timeline p { margin: 4px 0 0; }
+.programme strong { color: #40292f; }
+.running-order { margin: 0; padding-left: 23px; }
+.running-order > li { padding: 9px 0 9px 4px; border-bottom: 1px solid #e7dfe0; }
+.running-order > li::marker { color: #661f2b; font-weight: 700; }
+.running-order ul { padding-left: 18px; margin-top: 6px; }
+.programme-footnote { margin: 18px 0 0; font-size: .95rem; font-style: italic; }
